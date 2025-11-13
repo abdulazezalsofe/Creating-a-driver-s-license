@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OrgenalProject", "OrgenalProject.csproj", "{0CA1289F-E45C-4654-B56C-CEFCF78E5DD5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Businesslayers", "..\Businesslayers\Businesslayers.csproj", "{B5651AFC-9968-49CF-B2D8-7C59D4903BD8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CouncectLayers", "..\CouncectLayers\CouncectLayers.csproj", "{DBD89C82-7FC7-4D75-9071-EFFFAAB66308}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0CA1289F-E45C-4654-B56C-CEFCF78E5DD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CA1289F-E45C-4654-B56C-CEFCF78E5DD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CA1289F-E45C-4654-B56C-CEFCF78E5DD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CA1289F-E45C-4654-B56C-CEFCF78E5DD5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5651AFC-9968-49CF-B2D8-7C59D4903BD8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5651AFC-9968-49CF-B2D8-7C59D4903BD8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5651AFC-9968-49CF-B2D8-7C59D4903BD8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5651AFC-9968-49CF-B2D8-7C59D4903BD8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBD89C82-7FC7-4D75-9071-EFFFAAB66308}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBD89C82-7FC7-4D75-9071-EFFFAAB66308}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBD89C82-7FC7-4D75-9071-EFFFAAB66308}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBD89C82-7FC7-4D75-9071-EFFFAAB66308}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CAF3361C-045B-44A7-91EF-B675CC508988}
+	EndGlobalSection
+EndGlobal
